@@ -37,7 +37,7 @@ def build():
     shutil.copyfile(ROOT / 'LICENSE', SKILL / 'LICENSE')
     results = [archive(OUT / f'sketch-to-life-codex-v{VERSION}.zip',
                        public_files(SKILL), SKILL, 'sketch-to-life/')]
-    sources = [ROOT / name for name in ('README.md', 'LICENSE', '.gitignore', 'requirements-dev.txt')]
+    sources = [ROOT / name for name in ('README.md', 'README.en.md', 'LICENSE', '.gitignore', 'requirements-dev.txt')]
     for name in ('.github', 'skills', 'docs', 'examples', 'scripts', 'tests'):
         sources.extend(public_files(ROOT / name))
     results.append(archive(OUT / f'sketch-to-life-source-v{VERSION}.zip', sources, ROOT, 'sketch-to-life/'))
