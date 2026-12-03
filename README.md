@@ -89,6 +89,8 @@ WorkBuddy、豆包版本尚未达到相同视觉标准，不作为本次正式�
 
 ## 关于作者
 
+<img src="examples/stella-avatar.png" alt="裙裙 Stella 头像" width="160">
+
 **裙裙 Stella**
 
 👩‍💻 0代码研究AI玩法中 | Learn in public  
