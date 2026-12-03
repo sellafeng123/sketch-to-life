@@ -95,7 +95,7 @@ WorkBuddy、豆包版本尚未达到相同视觉标准，不作为本次正式�
 
 👩‍💻 0代码研究AI玩法中 | Learn in public  
 🎀 Share | AI·MKT·效率 | 更多探索中...  
-🐱 有1只咪 @梨头 Little🍐
+🐱 有1只咪
 
 - [小红书](https://xhslink.cn/o/1LnfcX7MKlw)
 - [抖音](https://v.douyin.com/a2O7_QLF5Hw/)
