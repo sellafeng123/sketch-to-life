@@ -1,0 +1,2 @@
+-r skills/stella-doodle-transform/requirements.txt
+PyYAML>=6
