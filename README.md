@@ -6,16 +6,32 @@
 
 由裙裙 Stella 制作的 Codex Skill。默认使用加粗、有颗粒和轻微歪斜的蜡笔笔触，补上照片里本来就有的材质细节，最后让实物瞬间出现。固定镜头，保留照片画幅，不添加手、画笔或文字。
 
-![逐笔涂鸦与实物瞬现效果](examples/preview.jpg)
-
 [新手按步骤使用](docs/新手教程.md) · [下载 Codex 安装包](https://github.com/sellafeng123/sketch-to-life/releases/latest) · [使用授权](LICENSE)
 
 ## 效果展示
 
-- [▶ 苹果早餐：逐笔画出苹果片与食物细节，再瞬间变成实物](examples/apple-doodle.mp4)
-- [▶ 面包早餐：粗颗粒蜡笔、撒糖霜细节与逐个实物瞬现](examples/breakfast-doodle.mp4)
+预览会在本页自动循环，直接看完整个“逐笔画出 → 实物瞬现”的过程。
 
-两条视频使用同一套已确认的默认笔触与瞬现规则；面包早餐也是安装包自带的环境检查示例。
+### 苹果早餐
+
+![苹果早餐：逐笔画出蜡笔涂鸦，再瞬间变成实物](examples/apple-doodle.gif)
+
+[下载完整 MP4](https://github.com/sellafeng123/sketch-to-life/raw/refs/heads/main/examples/apple-doodle.mp4)
+
+### 面包早餐
+
+![面包早餐：粗颗粒蜡笔、撒糖霜细节与逐个实物瞬现](examples/breakfast-doodle.gif)
+
+[下载完整 MP4](https://github.com/sellafeng123/sketch-to-life/raw/refs/heads/main/examples/breakfast-doodle.mp4)
+
+<details>
+<summary>查看「空背景 → 涂鸦 → 实物」三阶段对照图</summary>
+
+![逐笔涂鸦与实物瞬现效果对照](examples/preview.jpg)
+
+</details>
+
+两组案例使用同一套已确认的默认笔触与瞬现规则；面包早餐也是安装包自带的环境检查示例。GIF 为方便观看而压缩的无声预览，原画质请下载 MP4。
 
 ## 新手从这里开始
 
