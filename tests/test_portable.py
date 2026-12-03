@@ -108,7 +108,7 @@ class PortableTests(unittest.TestCase):
  def test_release_structures_metadata_and_relative_links(self):
   import re,yaml
   subprocess.run([sys.executable,str(ROOT/'scripts/build_release.py')],check=True,capture_output=True)
-  names=['sketch-to-life-codex-v1.0.2.zip','sketch-to-life-source-v1.0.2.zip']
+  names=['sketch-to-life-codex-v1.0.3.zip','sketch-to-life-source-v1.0.3.zip']
   for name in names:
    with zipfile.ZipFile(ROOT/'artifacts'/name)as z:
     entries=z.namelist();self.assertIsNone(z.testzip())

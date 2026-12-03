@@ -4,6 +4,8 @@
 
 This guide covers **Sketch to Life（涂鸦变变变）, the Codex Skill by 裙裙 Stella**. You choose a photo and review the result; Codex prepares the scene and renders the video. You do not need to write code, cut out every object, or draw the outlines yourself.
 
+[Quick start and workflow](../README.en.md#workflow) · [Prompt examples](../examples/prompts.en.md) · [Installation video (Chinese)](https://xhslink.cn/o/1yNN1LXeOlZ)
+
 ## 1. Prepare Codex and a workspace
 
 Start with the [official Codex site](https://developers.openai.com/codex/), install a suitable client, and sign in. This guide assumes a desktop session with local code execution; interface labels may vary by version.
@@ -38,7 +40,7 @@ A successful installation should include an actual local path containing `SKILL.
 ### Alternative: install from a ZIP
 
 1. Open the [latest release](https://github.com/sellafeng123/sketch-to-life/releases/latest).
-2. Download `sketch-to-life-codex-v1.0.2.zip`. GitHub's automatic `Source code (zip)` contains the entire repository; choose the Codex package for the simplest first installation.
+2. Download `sketch-to-life-codex-v1.0.3.zip`. GitHub's automatic `Source code (zip)` contains the entire repository; choose the Codex package for the simplest first installation.
 3. Extract it to obtain the `sketch-to-life` folder.
 4. Give Codex the actual path to that extracted folder and send:
 

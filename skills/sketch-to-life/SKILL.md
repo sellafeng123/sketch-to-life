@@ -1,17 +1,17 @@
 ---
 name: sketch-to-life
-description: 将照片制作成逐笔蜡笔涂鸦、补上材质小细节、再瞬间变成实物的短视频。用户要求涂鸦变变变、照片涂鸦成真或使用 Stella 已确认笔触时使用。
+description: 在 Codex 中将照片制作成逐笔蜡笔涂鸦、补上材质小细节、再瞬间变成实物的短视频。用户要求涂鸦变变变、照片涂鸦成真或使用 Stella 已确认笔触时使用。
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # Sketch to Life｜涂鸦变变变
 
-用户只需提供照片。执行任务的 Agent 负责识图、选择主体、准备背景与笔画，调用随包脚本输出视频。视觉与规则见 [已确认效果](references/original-look.md)，先打开其中的画笔与糖霜参考图。跨平台用同一渲染器，按当前宿主实际可用工具准备素材。
+用户只需提供照片。执行任务的 Agent 负责识图、选择主体、准备背景与笔画，调用随包脚本输出视频。视觉与规则见 [已确认效果](references/original-look.md)，先打开其中的画笔与糖霜参考图。当前正式版本仅面向 Codex，按本会话实际可用工具准备素材。
 
 ## 首先确认执行环境
 
-只读取当前平台对应的说明：[Codex](references/codex.md)、[WorkBuddy 桌面版](references/workbuddy.md)、[豆包工作电脑版](references/doubao.md)。其他能看图、编辑图片、读写文件并执行 Python 的 Agent，可按 [通用运行说明](references/runtime.md)执行，不预先宣称兼容。
+先读取 [Codex 说明](references/codex.md)，再按实际缺口查阅 [运行环境](references/runtime.md)。本包只正式支持 Codex；其他客户端不是当前执行入口，不以脚本可运行推断宿主已适配。
 
 用实际工具确认四项能力：读懂所传照片、编辑已有图片/补出背景、读写本轮工作区、执行 Python/FFmpeg。运行 `python scripts/doodle.py doctor` 检查依赖；它不调用模型、不会安装软件，也不能证明图片编辑能力可用。命令行中 `python` 应替换为当前宿主实际可用的 Python 3.9+ 解释器。
 
@@ -34,6 +34,8 @@ metadata:
 5. 运行 `python scripts/doodle.py render /path/new-scene/scene.json --output /path/result.mp4 --frames-dir /path/check-frames`。需要单帧时加 `--at 2.1 --still /path/frame.png`。示例：`assets/breakfast/scene.json` 可直接用于环境回归，不代表新照片已制作。
 
 ## 检查与交付
+
+交付前按[质量检查清单](references/qa-checklist.md)核对素材、绘制过程、实物瞬现与输出文件；程序检查不能替代视觉验收。
 
 检查连续取样或完整片段：早期、中段和最后一笔是否沿路径生长，颗粒是否稳定；材质是否在线稿之后出现；每次切换的相邻帧是否“完整线稿 → 完整实物”；有无物件提前露出、原投影残留、背景漂移或蒙版裁边。
 

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title description">
+  <title id="title">Sketch to Life｜涂鸦变变变</title>
+  <desc id="description">Codex Skill by 裙裙 Stella. 逐笔蜡笔、材质细节、实物瞬现。紫色和薄荷绿品牌配色。</desc>
+  <rect width="1200" height="260" rx="28" fill="#F5F0FF"/>
+  <path d="M2 32 Q4 4 34 2 H1166 Q1196 4 1198 32 V228 Q1194 256 1166 258 H34 Q6 254 2 228Z" fill="none" stroke="#C9AFFE" stroke-width="3"/>
+  <circle cx="1040" cy="95" r="156" fill="#A5D8DD" opacity=".30"/>
+  <g font-family="Arial, Arial Unicode MS, sans-serif">
+    <text x="52" y="84" font-size="57" font-weight="700" fill="#1E1B2E">Sketch to Life</text>
+    <text x="54" y="137" font-size="31" font-weight="600" fill="#8B5CF6">涂鸦变变变</text>
+    <path d="M55 152 Q170 147 286 153 Q344 156 404 151" fill="none" stroke="#C9AFFE" stroke-width="6" stroke-linecap="round"/>
+    <text x="54" y="194" font-size="23" fill="#6B6478">一张日常照片，画出一点小魔法。</text>
+    <text x="54" y="229" font-size="17" fill="#6B6478">by 裙裙 Stella</text>
+    <rect x="875" y="36" width="210" height="38" rx="19" fill="#8B5CF6"/>
+    <text x="980" y="62" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">CODEX SKILL</text>
+    <rect x="842" y="91" width="276" height="41" rx="20" fill="#FFFFFF"/>
+    <text x="980" y="119" text-anchor="middle" font-size="23" fill="#1E1B2E">逐笔蜡笔</text>
+    <rect x="842" y="143" width="276" height="41" rx="20" fill="#ECE2FF"/>
+    <text x="980" y="171" text-anchor="middle" font-size="23" fill="#1E1B2E">材质细节</text>
+    <rect x="842" y="195" width="276" height="41" rx="20" fill="#A5D8DD"/>
+    <text x="980" y="223" text-anchor="middle" font-size="23" fill="#1E1B2E">实物瞬现</text>
+  </g>
+  <path d="M770 70 L777 89 L797 96 L777 103 L770 123 L763 103 L743 96 L763 89Z" fill="#FBBF24" opacity=".90"/>
+  <path d="M693 202 Q710 190 724 200 Q737 210 751 196" fill="none" stroke="#C9AFFE" stroke-width="5" stroke-linecap="round"/>
+</svg>

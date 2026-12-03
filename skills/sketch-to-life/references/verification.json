@@ -1,64 +1,40 @@
 {
-  "date": "2026-12-01",
-  "name": "涂鸦变变变",
-  "version": "1.0.1",
-  "localCore": {
-    "status": "passed",
+  "date": "2026-12-03",
+  "name": "Sketch to Life｜涂鸦变变变",
+  "version": "1.0.3",
+  "scope": {
+    "officialHost": "Codex",
+    "releaseChanges": "Documentation, workflow, prompts, active visual standard and packaging; accepted renderer and scene assets unchanged",
+    "newPhotoGenerationThisRelease": false,
+    "windowsMachineTested": false,
+    "otherHostsSupported": false
+  },
+  "currentLocalChecks": {
     "os": "macOS arm64",
-    "python": "3.9.6",
-    "pillow": "11.3.0",
-    "ffmpeg": "imageio-ffmpeg 0.6.0 bundled FFmpeg 7.1",
-    "tests": 18,
-    "acceptedFrameHashesMatched": 21,
-    "twoPhotoCases": true,
-    "prepareSceneRealPhotoPassed": true,
-    "h264Export": true,
-    "videoSeconds": 15.866666666666667,
-    "fullVideoDecode": true,
-    "encodedFramesReviewed": 12
-  },
-  "hosts": {
-    "codex": {
-      "status": "verified_locally",
-      "imageEditing": "Existing two-photo pipeline completed and accepted by Stella"
+    "skillMetadata": "passed",
+    "unitTests": {
+      "total": 18,
+      "passed": 17,
+      "skipped": 1,
+      "skipReason": "Independent apple photo scene not supplied"
     },
-    "workbuddy_desktop": {
-      "status": "v1.0.0_client_import_and_sample_render_passed",
-      "newPhoto": "blocked by unacceptable background editing in the tested session",
-      "v1.0.1ClientRetest": "not executed"
-    },
-    "doubao_desktop": {
-      "status": "v1.0.0_new_photo_test_video_exported_visual_acceptance_failed",
-      "reason": "opening retained original object edges and cast shadows after composition",
-      "v1.0.1ClientRetest": "not executed"
-    },
-    "windows": {
-      "status": "not_executed",
-      "notes": "Path/discovery and package code tested locally; no Windows execution claimed"
-    }
+    "acceptedBreakfastFrameHashesMatched": 12,
+    "realH264EncodeAndDecode": "passed in portable CLI test",
+    "cleanupAndInstantRevealRegressions": "passed"
   },
-  "publication": {
-    "github": false,
-    "platformStores": false
+  "historicalVisualAcceptance": {
+    "approvedBy": "Stella",
+    "photoCases": 2,
+    "sampleNames": [
+      "apple breakfast",
+      "bread breakfast"
+    ],
+    "historicalAcceptedFrameHashes": 21,
+    "note": "Prior author-machine verification. The bundled test suite rechecks breakfast only unless DOODLE_APPLE_SCENE is provided."
   },
-  "distribution": {
-    "generic": "Standard Skill directory",
-    "workbuddy": "Dedicated official metadata; v1.0.0 client import verified; v1.0.1 local update packaged",
-    "doubao": "Standalone Skill/local-task archive; not an official plugin or CLI registration package"
-  },
-  "cleanupFix": {
-    "status": "verified_locally_on_doubao_prepared_assets",
-    "separateBodyAndCleanupRegions": true,
-    "opaqueCoreWithOutwardFeather": true,
-    "sharedShadowRestoreAfterLastObject": true,
-    "regressionTests": 5,
-    "priorVersionFailedCleanupRegressions": true,
-    "existingAcceptedFrameHashesMatched": 21,
-    "sourcePhotoEndpointExact": true,
-    "durationSeconds": 12.4,
-    "fullDecodeExit": 0,
-    "drawingPathsColorsAndTimingUnchanged": true,
-    "visualReview": "opening object remnants and major shadows cleared; drawing style quality remains a separate task",
-    "scope": "local common-core repair using saved client assets; not a new full client execution"
-  }
+  "limits": [
+    "New photos require image understanding, image editing, stroke planning and visual review in the actual session.",
+    "Passing local renderer tests does not verify image-editing access or full client execution.",
+    "No Windows-machine test or supported WorkBuddy, Doubao or Jimeng release is claimed."
+  ]
 }

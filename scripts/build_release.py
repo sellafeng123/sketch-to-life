@@ -9,7 +9,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / 'skills' / 'sketch-to-life'
 OUT = ROOT / 'artifacts'
-VERSION = '1.0.2'
+VERSION = '1.0.3'
 STAMP = (2026, 12, 3, 0, 0, 0)
 
 
