@@ -89,7 +89,11 @@ WorkBuddy、豆包版本尚未达到相同视觉标准，不作为本次正式�
 
 ## 关于作者
 
-裙裙 Stella：分享 AI 创作与工作流。
+**裙裙 Stella**
+
+👩‍💻 0代码研究AI玩法中 | Learn in public  
+🎀 Share | AI·MKT·效率 | 更多探索中...  
+🐱 有1只咪 @梨头 Little🍐
 
 - [小红书](https://xhslink.cn/o/1LnfcX7MKlw)
 - [抖音](https://v.douyin.com/a2O7_QLF5Hw/)
