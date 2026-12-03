@@ -41,14 +41,14 @@
 
 ```text
 请使用 skill-installer，从 https://github.com/sellafeng123/sketch-to-life
-的 skills/stella-doodle-transform 目录安装“涂鸦变变变”。
+的 skills/sketch-to-life 目录安装“涂鸦变变变”。
 安装后确认技能名称和实际路径；如果已有同名版本，先说明情况，不要直接覆盖。
 ```
 
 **第二步：检查。** 安装完成后，下一轮消息复制发送：
 
 ```text
-请检查 $stella-doodle-transform 是否可用，并按照它的 Codex 说明检查环境。
+请检查 $sketch-to-life 是否可用，并按照它的 Codex 说明检查环境。
 检查当前会话是否具备看图、图片编辑、工作区读写和 Python 本地执行能力。
 运行 doctor，再把包内早餐示例渲染成 MP4，保存到当前工作区。
 缺少 Python 依赖时优先使用当前工作区的虚拟环境，按客户端权限规则处理。
@@ -58,7 +58,7 @@
 **第三步：上传照片并制作。** 将自己的照片添加到对话，再发送：
 
 ```text
-用 $stella-doodle-transform 把这张照片做成“涂鸦变变变”视频，沿用默认效果：
+用 $sketch-to-life 把这张照片做成“涂鸦变变变”视频，沿用默认效果：
 加粗、有蜡笔颗粒、略微歪斜的线条，一笔笔真实画出来；
 补上符合照片的材质小细节；画完稍停，实物下一帧完整出现，不要渐显。
 保持原图画幅和固定镜头，不加手、画笔或文字。
@@ -69,7 +69,7 @@
 
 ## 这个版本的范围
 
-当前正式分享 **Codex 版 1.0.1**。Stella 已验收两张照片的效果；代码提供随包示例及回归检查。macOS 已有本地验证，Windows 尚未实机验证。不同照片仍需要逐张检查背景、轮廓、材质和遮挡。
+当前正式分享 **Codex 版 1.0.2**。Stella 已验收两张照片的效果；代码提供随包示例及回归检查。macOS 已有本地验证，Windows 尚未实机验证。不同照片仍需要逐张检查背景、轮廓、材质和遮挡。
 
 WorkBuddy、豆包版本尚未达到相同视觉标准，不作为本次正式支持的平台；也未上传即梦 Skill 市场。包内保留的其他宿主技术参考和历史验证记录不代表兼容承诺。
 
@@ -98,6 +98,6 @@ WorkBuddy、豆包版本尚未达到相同视觉标准，不作为本次正式�
 
 ## 给想修改源码的人
 
-技能入口在 [skills/stella-doodle-transform/SKILL.md](skills/stella-doodle-transform/SKILL.md)。技术标识保留 `stella-doodle-transform`，仓库名为 `sketch-to-life`，不影响使用。
+技能入口在 [skills/sketch-to-life/SKILL.md](skills/sketch-to-life/SKILL.md)。技能文件夹、安装目录和技能标识均为 `sketch-to-life`，在对话中使用 `$sketch-to-life` 调用。
 
 在独立虚拟环境安装 `requirements-dev.txt`，运行 `python -m unittest discover -s tests -p 'test_*.py' -v`。运行 `python scripts/build_release.py` 可在 `artifacts/` 重建 Codex 安装包与源码包，不会上传。更多说明见[维护与验证](docs/维护与验证.md)。

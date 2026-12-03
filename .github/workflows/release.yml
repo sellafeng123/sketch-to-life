@@ -1,4 +1,4 @@
-name: Publish Codex v1.0.1
+name: Publish Codex v1.0.2
 
 on:
   push:
@@ -7,14 +7,14 @@ on:
       - .github/workflows/release.yml
       - scripts/build_release.py
       - skills/**
-      - docs/发布说明-v1.0.1.md
+      - docs/发布说明-v1.0.2.md
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: publish-codex-v1.0.1
+  group: publish-codex-v1.0.2
   cancel-in-progress: false
 
 jobs:
@@ -31,16 +31,16 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          if gh release view v1.0.1 >/dev/null 2>&1; then
-            echo "v1.0.1 already exists; keeping the existing release unchanged."
+          if gh release view v1.0.2 >/dev/null 2>&1; then
+            echo "v1.0.2 already exists; keeping the existing release unchanged."
             exit 0
           fi
-          gh release create v1.0.1 \
-            artifacts/sketch-to-life-codex-v1.0.1.zip \
-            artifacts/sketch-to-life-source-v1.0.1.zip \
+          gh release create v1.0.2 \
+            artifacts/sketch-to-life-codex-v1.0.2.zip \
+            artifacts/sketch-to-life-source-v1.0.2.zip \
             artifacts/SHA256SUMS.txt \
             artifacts/packages.json \
             --target "$GITHUB_SHA" \
-            --title "Sketch to Life v1.0.1｜涂鸦变变变 · Codex 版" \
-            --notes-file docs/发布说明-v1.0.1.md \
+            --title "Sketch to Life v1.0.2｜涂鸦变变变 · Codex 版" \
+            --notes-file docs/发布说明-v1.0.2.md \
             --latest

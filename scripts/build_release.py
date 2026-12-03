@@ -7,9 +7,9 @@ import shutil
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILL = ROOT / 'skills' / 'stella-doodle-transform'
+SKILL = ROOT / 'skills' / 'sketch-to-life'
 OUT = ROOT / 'artifacts'
-VERSION = '1.0.1'
+VERSION = '1.0.2'
 STAMP = (2026, 12, 3, 0, 0, 0)
 
 
@@ -36,7 +36,7 @@ def build():
     OUT.mkdir(exist_ok=True)
     shutil.copyfile(ROOT / 'LICENSE', SKILL / 'LICENSE')
     results = [archive(OUT / f'sketch-to-life-codex-v{VERSION}.zip',
-                       public_files(SKILL), SKILL, 'stella-doodle-transform/')]
+                       public_files(SKILL), SKILL, 'sketch-to-life/')]
     sources = [ROOT / name for name in ('README.md', 'LICENSE', '.gitignore', 'requirements-dev.txt')]
     for name in ('.github', 'skills', 'docs', 'examples', 'scripts', 'tests'):
         sources.extend(public_files(ROOT / name))

@@ -12,7 +12,7 @@ from unittest.mock import patch
 import zipfile
 
 ROOT=Path(__file__).resolve().parents[1]
-SKILL=ROOT/'skills/stella-doodle-transform'
+SKILL=ROOT/'skills/sketch-to-life'
 sys.path.insert(0,str(SKILL/'scripts'))
 from PIL import Image,ImageChops,ImageDraw
 from render import Scene
@@ -108,12 +108,12 @@ class PortableTests(unittest.TestCase):
  def test_release_structures_metadata_and_relative_links(self):
   import re,yaml
   subprocess.run([sys.executable,str(ROOT/'scripts/build_release.py')],check=True,capture_output=True)
-  names=['sketch-to-life-codex-v1.0.1.zip','sketch-to-life-source-v1.0.1.zip']
+  names=['sketch-to-life-codex-v1.0.2.zip','sketch-to-life-source-v1.0.2.zip']
   for name in names:
    with zipfile.ZipFile(ROOT/'artifacts'/name)as z:
     entries=z.namelist();self.assertIsNone(z.testzip())
-    prefix='stella-doodle-transform/'if '-codex-' in name else 'sketch-to-life/skills/stella-doodle-transform/'
-    body=z.read(prefix+'SKILL.md').decode('utf-8');front=yaml.safe_load(body.split('---',2)[1]);self.assertEqual(front['name'],'stella-doodle-transform')
+    prefix='sketch-to-life/'if '-codex-' in name else 'sketch-to-life/skills/sketch-to-life/'
+    body=z.read(prefix+'SKILL.md').decode('utf-8');front=yaml.safe_load(body.split('---',2)[1]);self.assertEqual(front['name'],'sketch-to-life')
     self.assertEqual(z.read(prefix+'LICENSE'),(ROOT/'LICENSE').read_bytes())
     for entry in entries:
      self.assertFalse(entry.startswith('/'));self.assertNotIn('..',Path(entry).parts)

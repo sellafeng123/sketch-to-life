@@ -12,7 +12,7 @@ import unittest
 from PIL import Image, ImageChops, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPTS = Path(os.environ.get('DOODLE_SCRIPTS', ROOT/'skills/stella-doodle-transform/scripts'))
+SCRIPTS = Path(os.environ.get('DOODLE_SCRIPTS', ROOT/'skills/sketch-to-life/scripts'))
 sys.path.insert(0, str(SCRIPTS))
 from prepare_scene import prepare
 from render import Scene

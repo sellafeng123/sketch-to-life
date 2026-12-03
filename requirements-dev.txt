@@ -1,2 +1,2 @@
--r skills/stella-doodle-transform/requirements.txt
+-r skills/sketch-to-life/requirements.txt
 PyYAML>=6

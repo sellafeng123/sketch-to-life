@@ -4,4 +4,4 @@
 
 图像生成输出要复制到本轮工作区。用相同的 `doodle.py prepare/render/check` 脚本进行合成，不改变已认可的笔触与瞬现规则。安装路径遵循当前 Codex 的技能安装机制，不把本包解压路径写死进场景。
 
-对首次使用者，先运行 doctor 和包内早餐示例，再制作新照片。展示实际生成的本地文件。技能包迁移自旧内部标识 stella-super-transform，公开标识为 stella-doodle-transform，中文名称始终使用“涂鸦变变变”。
+对首次使用者，先运行 doctor 和包内早餐示例，再制作新照片。展示实际生成的本地文件。技能文件夹和公开标识统一为 `sketch-to-life`，调用指令为 `$sketch-to-life`，展示名为“Sketch to Life｜涂鸦变变变”。

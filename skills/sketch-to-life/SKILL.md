@@ -1,11 +1,11 @@
 ---
-name: stella-doodle-transform
+name: sketch-to-life
 description: 将照片制作成逐笔蜡笔涂鸦、补上材质小细节、再瞬间变成实物的短视频。用户要求涂鸦变变变、照片涂鸦成真或使用 Stella 已确认笔触时使用。
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
-# 涂鸦变变变
+# Sketch to Life｜涂鸦变变变
 
 用户只需提供照片。执行任务的 Agent 负责识图、选择主体、准备背景与笔画，调用随包脚本输出视频。视觉与规则见 [已确认效果](references/original-look.md)，先打开其中的画笔与糖霜参考图。跨平台用同一渲染器，按当前宿主实际可用工具准备素材。
 
